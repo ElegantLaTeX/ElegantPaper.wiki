@@ -1,5 +1,3 @@
-# ElegantNote
-
 [Homepage](https://elegantlatex.org/) | [Github](https://github.com/ElegantLaTeX/ElegantNote) | [CTAN](https://ctan.org/pkg/elegantnote) | [Wiki](https://github.com/ElegantLaTeX/ElegantNote/wiki) | [Weibo](https://weibo.com/elegantlatex)
 
 ![License](https://img.shields.io/ctan/l/elegantnote.svg)
