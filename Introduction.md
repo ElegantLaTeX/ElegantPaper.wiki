@@ -1,0 +1,1 @@
+This template is based on the standard LaTeX `article` class, which means you can pass the arguments of article class to it (`a4paper`, `12pt` and etc.). It supports different engines, You can choose either `PDFLaTeX` or `XeLaTeX` .
