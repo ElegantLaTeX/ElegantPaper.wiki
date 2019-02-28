@@ -22,10 +22,10 @@
 * How to Use
     * [Installation](https://github.com/ElegantLaTeX/ElegantPaper/wiki/Installation)
     * [Languages](https://github.com/ElegantLaTeX/ElegantPaper/wiki/Languages)
-    * [FontSettings](https://github.com/ElegantLaTeX/ElegantPaper/wiki/FontSettings)
-    * [CustomCommands](https://github.com/ElegantLaTeX/ElegantPaper/wiki/CustomCommands)
+    * [Font Settings](https://github.com/ElegantLaTeX/ElegantPaper/wiki/FontSettings)
+    * [Custom Commands](https://github.com/ElegantLaTeX/ElegantPaper/wiki/CustomCommands)
     * [Lists](https://github.com/ElegantLaTeX/ElegantPaper/wiki/Lists)
-    * [Grapewfhics](https://github.com/ElegantLaTeX/ElegantPaper/wiki/Graphics)
+    * [Graphics](https://github.com/ElegantLaTeX/ElegantPaper/wiki/Graphics)
     * [Tables](https://github.com/ElegantLaTeX/ElegantPaper/wiki/Tables)
     * [Bibliography](https://github.com/ElegantLaTeX/ElegantPaper/wiki/Bibliography)
 * [Minimal Example](https://github.com/ElegantLaTeX/ElegantPaper/wiki/MinimalExample)
